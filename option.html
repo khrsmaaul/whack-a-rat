@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whack a Rat - Options</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="option">
+
+  <div class="form-row">
+    <label class="form-label" for="player-name">Name</label>
+    <input id="player-name" type="text" maxlength="12" autocomplete="off">
+  </div>
+
+  <div class="form-row">
+    <span class="form-label">Difficulties</span>
+    <div class="radio-group">
+      <label><input type="radio" name="difficulty" value="easy" checked> easy</label>
+      <label><input type="radio" name="difficulty" value="hard"> hard</label>
+    </div>
+  </div>
+
+  <button id="btn-start" class="pill-btn" disabled>START</button>
+<script src="js/option.js"></script>
+</body>
+</html>

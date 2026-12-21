@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whack a Rat - Result</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="result">
+
+  <main class="stage">
+
+    <!-- Tampil kalau menang -->
+    <section id="win" class="win hidden">
+      <h1 class="win-title">CONGRATULATION</h1>
+      <div class="win-name" id="win-name"></div>
+      <div class="win-score" id="win-score"></div>
+      <a class="win-btn" id="btn-leaderboard" href="leaderboard.html">LEADERBOARD</a>
+    </section>
+
+    <!-- Tampil kalau kalah -->
+    <section id="lose" class="lose hidden">
+      <img class="lose-art" src="assets/images/lost-lawsuit.png" alt="Lawsuit letter">
+      <div class="lose-text">
+        <h1 class="lose-title">TOO BAD</h1>
+        <div class="lose-name" id="lose-name"></div>
+        <a class="lose-home" href="index.html">
+          <img src="assets/images/home.png" alt="Home">
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/result.js"></script>
+</body>
+</html>
